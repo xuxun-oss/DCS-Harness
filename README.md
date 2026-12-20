@@ -1,5 +1,7 @@
 # dsh-dcs-cloud
 
+> 📌 **DSH 0.3 兼容维护 fork**：本仓库基于 `BGIResearch/DCS-Harness@2.17.3`，适配 DSH `0.3.0-rc.4`（`engines.dsh`、React 19、`dsh-client-ui-slots`）。变更见 [CHANGELOG.md](CHANGELOG.md)。
+
 [![GitHub stars](https://img.shields.io/github/stars/BGIResearch/DCS-Harness?style=flat-square)](https://github.com/BGIResearch/DCS-Harness/stargazers)
 [![GitHub license](https://img.shields.io/github/license/BGIResearch/DCS-Harness?style=flat-square)](LICENSE)
 [![GitHub release](https://img.shields.io/github/v/release/BGIResearch/DCS-Harness?style=flat-square)](https://github.com/BGIResearch/DCS-Harness/releases)
