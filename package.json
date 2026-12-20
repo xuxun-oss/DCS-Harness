@@ -1,0 +1,67 @@
+{
+  "name": "dsh-dcs-cloud",
+  "version": "2.17.4",
+  "description": "DeepSeek Harness 插件：接入 BGI Research 的 dcs CLI，面向 DCS Cloud 的基因组/时空组学生信研究编排 —— 数据检索、Genpilot 流程复用、DCS 原生 skill/专家、在线容器、离线任务投递、脚本审计与学术报告生成。",
+  "keywords": [
+    "deepseek",
+    "harness",
+    "dsh",
+    "cordis",
+    "plugin",
+    "dcs",
+    "dcs-cloud",
+    "genomics",
+    "bioinformatics",
+    "spatial-omics",
+    "stomics",
+    "bgi"
+  ],
+  "type": "module",
+  "main": "lib/index.js",
+  "exports": {
+    ".": "./lib/index.js",
+    "./client": "./lib/client.js",
+    "./package.json": "./package.json"
+  },
+  "files": [
+    "lib",
+    "cordis.patch.yml",
+    "README.md",
+    "CHANGELOG.md",
+    "docs",
+    "assets"
+  ],
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/BGIResearch/DCS-Harness.git"
+  },
+  "bugs": {
+    "url": "https://github.com/BGIResearch/DCS-Harness/issues"
+  },
+  "homepage": "https://github.com/BGIResearch/DCS-Harness#readme",
+  "scripts": {
+    "check": "node scripts/check-hooks.cjs",
+    "precommit": "npm run check"
+  },
+  "dependencies": {},
+  "dsh": {
+    "client": {
+      "inject": [
+        "@deepseek-ai/dsh-client-ui-slots"
+      ],
+      "platform": "web"
+    },
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    }
+  },
+  "peerDependencies": {
+    "@deepseek-ai/dsh-tools": "^0.3.0-rc.4",
+    "react": "^19.3.1"
+  },
+  "engines": {
+    "node": ">=18.0.0",
+    "dsh": "^0.3.0-rc.4"
+  }
+}
